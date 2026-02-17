@@ -1,0 +1,20 @@
+[project]
+name = "cal"
+version = "0.1.0"
+description = "This is an application used to track calories"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "altair<5",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "pandas>=3.0.0",
+    "requests>=2.32.5",
+    "streamlit>=1.19.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.1.0",
+    "pytest>=9.0.2",
+]

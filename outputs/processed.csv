@@ -1,0 +1,13 @@
+order_id,customer_name,city,product,category,price,quantity,order_date,payment_method,rating,total
+1001,John Kamau,Nairobi,Laptop,Electronics,850,1,2025-01-12,Card,5,5005
+1002,Aisha Ali,Mombasa,Headphones,Electronics,120,2,2025-01-13,Mpesa,4,4008
+1003,Peter Otieno,Kisumu,Office Chair,Furniture,210,1,2025-01-15,Card,4,4012
+1004,Mary Wanjiku,Nakuru,Notebook,Stationery,5,10,2025-01-18,Cash,3,3012
+1005,David Mwangi,Eldoret,Smartphone,Electronics,650,1,2025-01-20,Mpesa,5,5025
+1006,Fatuma Noor,Garissa,Desk,Furniture,300,1,2025-01-21,Card,4,4024
+1007,James Kiptoo,Nairobi,Monitor,Electronics,220,2,2025-01-25,Mpesa,5,5035
+1008,Sarah Njeri,Thika,Backpack,Accessories,45,3,2025-01-28,Cash,4,4032
+1009,Brian Ouma,Kisii,Printer,Electronics,180,1,2025-02-02,Card,3,3027
+1010,Grace Atieno,Mombasa,Water Bottle,Accessories,15,5,2025-02-04,Mpesa,4,4040
+1011,Kevin Mutiso,Nairobi,Keyboard,Electronics,35,2,2025-02-06,Card,5,5055
+1012,Linda Chebet,Eldoret,Bookshelf,Furniture,140,1,2025-02-09,Cash,4,4048
